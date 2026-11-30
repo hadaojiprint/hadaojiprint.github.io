@@ -130,10 +130,23 @@
     button.addEventListener('click', () => setOpen(false))
   );
   menu.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => setOpen(false)));
-  document.querySelectorAll('a[href^="https://lin.ee/"]').forEach((link) => {
-    if (link.dataset.gaLineTracked === 'true') return;
-    link.dataset.gaLineTracked = 'true';
-    link.addEventListener('click', () => {
+  // Track navigation intent, not confirmed LINE friend additions or enquiries.
+  document.addEventListener('click', (event) => {
+    const link = event.target.closest?.('a[href]');
+    if (!link) return;
+    const url = new URL(link.href, location.href);
+    const isLine = url.hostname === 'lin.ee' || (url.hostname === 'line.me' && url.pathname.startsWith('/R/ti/p/'));
+    if (!isLine) {
+      const name = url.origin === location.origin && /^\/estimate\/?$/.test(url.pathname) ? 'estimate_click'
+        : url.origin === location.origin && /^\/contact\/?$/.test(url.pathname) ? 'contact_click'
+        : url.protocol === 'mailto:' ? 'email_contact_click' : null;
+      if (name && typeof gtag === 'function') gtag('event', name, {
+        event_category: 'contact', page_path: location.pathname,
+        event_label: link.closest('.site-menu') ? 'site_menu' : 'page_cta',
+        transport_type: 'beacon'
+      });
+      return;
+    }
       if (typeof gtag === 'function') {
         gtag('event', 'line_click', {
           event_category: 'contact',
@@ -162,8 +175,7 @@
           }
         });
       }
-    });
-  });
+  }, true);
   document.addEventListener('keydown', (event) => {
     if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') setOpen(false);
   });
