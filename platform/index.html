@@ -309,16 +309,39 @@
       font-size: 18px !important;
     }
   }
-</style></head>
+</style>  <style>
+    .hero h1 {font-size:clamp(40px,6.1vw,84px)}
+    .lp-small-order-work {display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);align-items:center;gap:clamp(16px,3vw,30px);box-sizing:border-box;max-width:1100px;margin:26px auto 0;padding:clamp(14px,2.5vw,26px);background:#fff;border:2px solid #141414;border-radius:16px}
+    .lp-small-order-work img {display:block;width:100%;height:auto;border-radius:10px}
+    .lp-small-order-work h3 {margin:6px 0 9px;font-size:clamp(20px,2.8vw,27px);line-height:1.35}
+    .lp-small-order-work p {margin:0 0 8px}
+    .lp-small-order-work-label {font-size:13px;font-weight:800}
+    .lp-small-order-work-note {font-size:13px;color:#494949}
+    .lp-small-order-work a {display:inline-flex;align-items:center;min-height:44px;color:#124877;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+    .lp-small-order-work a:focus-visible {outline:2px solid #124877;outline-offset:3px}
+    @media(max-width:900px){.hero h1{font-size:clamp(24px,7.1vw,46px)!important}}
+    @media(max-width:540px){.lp-small-order-work{grid-template-columns:1fr}.lp-small-order-work img{width:min(100%,170px);margin-inline:auto}}
+  </style>
+</head>
 <body>
   <header class="site-header" data-header=""><a class="brand" href="#top" aria-label="HADAOJI PRINT トップへ"><span class="brand-mark">HP</span><span class="brand-text"><strong>HADAOJI PRINT</strong><small>WEAR PRINT STUDIO</small></span></a><button class="menu-toggle" type="button" aria-label="メニューを開く" aria-expanded="false" data-menu-toggle="">☰</button><nav class="site-nav" data-nav=""><a href="#services">できること</a><a href="#works">制作実績</a><a href="#reason">選ばれる理由</a><a href="#flow">流れ</a><a href="#price">料金目安</a><a class="nav-cta" href="https://lin.ee/YDuYZbM" data-line-placement="header">LINEで簡単相談</a></nav></header>
   <main id="top">
-    <section class="hero"><div class="hero-bg" aria-hidden="true"><img src="assets/hero.png" alt=""></div><div class="hero-content reveal active"><p class="eyebrow">オリジナルTシャツ｜1枚から全国対応</p><h1>作りたいイメージ、<br><em>LINEで簡単相談。</em></h1><p class="hero-lead">デザインがなくても、ツールが使えなくても大丈夫。作りたいイメージをLINEで教えてください。初めての1着を、一緒に考えます。</p><div class="hero-mini" aria-label="対応内容"><span>自分だけの1枚</span><span>プレゼント</span><span>お揃い・チームウェア</span></div><p class="quick-estimate">画像がなくてもOK。<b>言葉だけのイメージ</b>から相談できます。</p><div class="hero-actions"><a class="btn primary pulse" href="https://lin.ee/YDuYZbM" data-line-placement="hero">LINEで簡単相談</a><a class="btn secondary" href="#first-shirt-price">1枚・2枚の料金を見る</a></div><p class="hero-reassurance">相談・見積もり無料。金額を確認してから、注文を決められます。</p></div><div class="hero-card reveal active"><span>例えば、こんな一言から</span><strong>「Tシャツを1枚<br>作ってみたいです」</strong><p>デザイン・枚数・時期が未定でもOK。画像があれば一緒に送ってください。</p></div><img class="mascot mascot-hero" src="assets/hadaoji-kun.png?v=6" alt="ハダオジくん（ハダオジプリント公式キャラクター）"></section>
+    <section class="hero"><div class="hero-bg" aria-hidden="true"><img src="assets/hero.png" alt=""></div><div class="hero-content reveal active"><p class="eyebrow">オリジナルTシャツ｜1枚から全国対応</p><h1>オリジナルTシャツを<br><em>1枚から。</em></h1><p class="hero-lead">スマホの写真・手描きラフ・AI画像から相談できます。データの作り方が分からなくても、まずはLINEでご相談ください。</p><div class="hero-mini" aria-label="対応内容"><span>自分だけの1枚</span><span>プレゼント</span><span>お揃い・チームウェア</span></div><p class="quick-estimate">画像がなくてもOK。<b>言葉だけのイメージ</b>から相談できます。</p><div class="hero-actions"><a class="btn primary pulse" href="https://lin.ee/YDuYZbM" data-line-placement="hero">LINEで簡単相談</a><a class="btn secondary" href="#first-shirt-price">1枚・2枚の料金を見る</a></div><p class="hero-reassurance">相談・見積もり無料。金額を確認してから、注文を決められます。</p></div><div class="hero-card reveal active"><span>例えば、こんな一言から</span><strong>「Tシャツを1枚<br>作ってみたいです」</strong><p>デザイン・枚数・時期が未定でもOK。画像があれば一緒に送ってください。</p></div><img class="mascot mascot-hero" src="assets/hadaoji-kun.png?v=6" alt="ハダオジくん（ハダオジプリント公式キャラクター）"></section>
     <section class="trust-strip" aria-label="HADAOJI PRINTの特徴"><div><strong>1枚〜</strong><span>小ロット歓迎</span></div><div><strong>無料</strong><span>デザイン相談</span></div><div><strong>修正OK</strong><span>納得まで相談</span></div><div><strong>全国</strong><span>発送対応</span></div><div><strong>LINE</strong><span>言葉だけでもOK</span></div></section>
     <section id="first-shirt-price" class="section first-shirt-price" aria-labelledby="first-shirt-price-title">
       <div class="first-shirt-intro"><p class="eyebrow">YOUR FIRST T-SHIRT</p><h2 id="first-shirt-price-title">まず1枚、作ってみたい。<br>気になる総額から確認できます。</h2><p>枚数を増やさなくても大丈夫。必要な枚数と、残したいデザインから一緒に考えます。</p></div>
       <div class="first-shirt-cards"><article><span>自分用・プレゼントに</span><h3>1枚つくる場合</h3><strong>4,312<small>円（税込）</small></strong><p>本体＋10cm×10cmのDTFプリント<br>＋送料1回分を含む参考例</p><details><summary>料金の内訳を見る</summary><p>本体720円＋加工2,200円＋送料1,000円＝税別3,920円。消費税392円を加えた総額です。</p></details></article><article><span>2人でお揃いに</span><h3>2枚つくる場合</h3><strong>5,324<small>円（税込・2枚合計）</small></strong><p>1枚あたり2,662円（税込）<br>同じデザイン・1回の発送の場合</p><details><summary>料金の内訳を見る</summary><p>本体720円×2枚＋加工1,200円×2枚＋送料1,000円＝税別4,840円。消費税484円を加えた総額です。</p></details></article></div>
       <p class="first-shirt-conditions">カラー綿Tシャツ・通常サイズ、本体税別720円、DTF 10cm×10cm・前面1か所、使えるデータがあり追加調整不要の場合の計算例です。2枚は同じ画像・大きさ・位置が条件です。ウェア・サイズ・加工箇所・個別の名入れ・データ調整・包装・配送条件で総額は変わります。正式な税込総額は制作前にご案内します。</p>
+      <figure class="lp-small-order-work">
+        <img src="../public/works/dtf-gift-back-cave.webp" alt="5周年記念に制作した黒いTシャツの背中に入れた白いプリント" width="1024" height="1536" loading="lazy" decoding="async">
+        <figcaption>
+          <p class="lp-small-order-work-label">制作事例｜2枚</p>
+          <h3>5周年を祝う、記念のプレゼントTシャツ</h3>
+          <p>黒の綿Tシャツに、左胸と背中の2か所を白のDTF転写で仕上げました。</p>
+          <p class="lp-small-order-work-note">※上の料金例はプリント1か所。この事例とは仕様が異なります。</p>
+          <a href="../works/#case-002">この制作事例を見る →</a>
+        </figcaption>
+      </figure>
       <div class="first-shirt-consult"><h3>「予算を超えそう」も、そのまま相談できます。</h3><p>プリントを小さくする、前後を1か所にする、ウェアを変えるなど、見た目や着心地の違いも含めて検討できます。希望の予算は、送料を含む総額で教えてください。</p><a class="btn primary" href="https://lin.ee/YDuYZbM" data-line-placement="small_order_budget">必要な枚数と予算をLINEで相談</a><a class="first-shirt-more" href="../articles/one-shirt/#why-cost">なぜ1枚だと割高になる？ 料金の理由を見る →</a><small>相談・見積もり無料。金額と仕上がりを確認してから、注文するか決められます。</small></div>
     </section>
     <section class="line-start" aria-labelledby="line-start-title"><div class="line-start-inner reveal"><div class="line-start-copy"><p class="eyebrow">LINE START</p><h2 id="line-start-title">まだ何も決まっていなくても<br>大丈夫です。</h2><p>「自分用に1枚作りたい」「予算の中で作れる？」など、言葉だけで相談できます。デザイン・枚数・希望時期は、わかる範囲だけで大丈夫です。</p><div class="line-start-points" aria-label="LINE相談から注文までの流れ"><span><b>1</b>イメージをLINEで相談</span><span><b>2</b>金額・仕上がりを確認</span><span><b>3</b>納得してから注文</span></div></div><div class="line-start-action"><strong>相談だけでもOK</strong><p>内容が固まっていなくても、一緒に整理します。</p><a class="btn line-start-btn pulse" href="https://lin.ee/YDuYZbM" data-line-placement="early_cta">LINEで簡単相談</a><small>相談・見積もり無料／1枚から対応</small></div></div></section>
