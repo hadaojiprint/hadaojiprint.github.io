@@ -50,6 +50,17 @@
 @media(max-width:600px){.print-life-promo{padding:0 16px;margin:28px auto}.print-life-copy{display:block;padding:20px 16px}.print-life-play{display:block;margin-top:18px}.print-life-copy p{font-size:14px}}
 </style>
 <style>
+/* The official LINE entry is the main action, with the article links still available below. */
+.hero-line-cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;max-width:100%;box-sizing:border-box;margin-top:16px;padding:10px 15px;border:3px solid #d8ffe6;background:#06c755;color:#082017;box-shadow:4px 4px #0b6f38;font-size:clamp(14px,2.3vw,17px);font-weight:800;line-height:1.35;text-align:center;text-decoration:none}
+.hero-line-cta:hover{background:#35e37b}
+.hero-line-cta:focus-visible{outline:3px solid #ffe36c;outline-offset:4px}
+.island-hero .hero-actions{margin-top:20px}
+@media(max-width:620px){
+  .island-hero .hero-copy{align-self:start}
+  .island-hero h1{margin:16px 0;font-size:clamp(38px,10vw,48px)}
+  .hero-line-cta{width:100%}
+  .island-hero .hero-actions{gap:14px}
+}
 /* Keep article discovery before introductions, tools and games. */
 .home-articles{scroll-margin-top:100px}
 .home-articles .article-list article{position:relative}
@@ -104,7 +115,8 @@
       <div class="hero-copy">
         <p class="status"><span>●</span> めざせ！プリント冒険島 / WORLD 1-1</p>
         <h1>オリジナル<br><em>Tシャツを</em><br>1枚から</h1>
-        <p class="lead">データがなくても、初めてでも相談できます。<br>スマホ画像・手描きラフ・Canvaデータも相談できます。</p>
+        <p class="lead" id="hero-line-help">AI画像・スマホ写真・手描きラフでもOK。<br>プリントできるか、まずは画像を見てお答えします。</p>
+        <a class="hero-line-cta" href="https://lin.ee/YDuYZbM" target="_blank" rel="noopener" aria-describedby="hero-line-help">画像1枚でLINE相談 <span aria-hidden="true">▶</span></a>
         <div class="hero-actions"><a class="pixel-button" href="#articles">▶ 知りたい記事を選ぶ</a><a class="sub-link" href="./articles/canva-to-shirt/">Canvaで作る方法を読む ▶</a></div>
         <a class="hero-failure-banner" href="./articles/tshirt-print-failures/" aria-label="ネット注文のTシャツプリント失敗あるある10選を読む">
           <span class="hero-failure-banner-badge">注意！<br>10選</span>
