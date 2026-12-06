@@ -29,20 +29,27 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/public/apple-touch-icon.png?v=20260829">
   <link rel="stylesheet" href="../styles.css?v=20260908quality2">
 
+  <style>
+    .estimate-start-route { margin-top: 1rem; max-width: 38rem; }
+    .estimate-start-route .line-contact-link { display: inline-flex; align-items: center; gap: .6rem; min-height: 44px; }
+    .estimate-start-route p { margin: .65rem 0 0; }
+    .gift-estimate-note { padding: .8rem 1rem; margin: 0 0 1rem; border: 1px solid #d4ad57; border-radius: .5rem; background: #fff4d6; color: #35260c; }
+  </style>
 </head>
 <body class="estimate-page"><div class="scanlines" aria-hidden="true"></div>
 <header class="game-header island-header"><a class="logo" href="../"><span class="logo-pixel">H</span><span>HADAOJI PRINT<br><b>QUEST</b></span></a><nav aria-label="メインメニュー"><a href="../">TOP</a><a href="#order">ORDER</a><a href="#contact">CONTACT</a></nav><a class="pixel-button small" href="../">MAP ◀</a></header>
 
 <main>
   <section class="estimate-hero">
-    <div class="estimate-hero-copy"><span class="info-kicker">FREE ESTIMATE / QUEST 01</span><h1>無料見積もり<br><em>クエスト</em></h1><p>まだ全部決まっていなくても大丈夫。<br>分かるところだけ入力してください。</p><div class="estimate-badges"><span>相談無料</span><span>1枚からOK</span><span>全国対応</span></div></div>
+    <div class="estimate-hero-copy"><span class="info-kicker">FREE ESTIMATE / QUEST 01</span><h1>無料見積もり<br><em>クエスト</em></h1><p>まだ全部決まっていなくても大丈夫。<br>分かるところだけ入力してください。</p><div class="estimate-badges"><span>相談無料</span><span>1枚からOK</span><span>全国対応</span></div><div class="estimate-start-route"><a class="line-contact-link" href="https://lin.ee/YDuYZbM" target="_blank" rel="noopener"><b>LINE</b><span>画像1枚でLINE相談</span><em aria-hidden="true">▶</em></a><p>「この画像で1枚作れますか？」だけでOK。メールで見積もりをご希望の方は、下のフォームをご利用ください。</p></div></div>
     <div class="estimate-cast"><div class="estimate-speech">必要な装備を<br><b>一緒に選ぼう！</b></div><img src="../public/hadaoji-kun.png" alt="見積もりを案内するハダオジくん"></div>
   </section>
 
   <div class="estimate-main" id="order">
     <form class="estimate-form" id="estimate-form" action="https://script.google.com/macros/s/AKfycbzAhqgykju9atS9Rui_QGHvmN6ANVZpYEqZ-YE7aN5QxBsJ0N9BAYujSa5FM3SR48hh/exec" method="POST" target="estimate-submit-frame">
       <input type="hidden" name="プリント位置" id="print-position-value" value="">
-      <div class="form-intro"><span>HOW TO PLAY</span><p><b>必須は5項目だけ。</b>分かる範囲で入力してください。</p></div>
+      <p id="gift-estimate-note" class="gift-estimate-note" hidden>記念Tシャツの事例に合わせて、黒の綿Tシャツ2枚・左胸と背中のプリントを入力しました。枚数や色、位置は変更できます。料金は仕様を確認してご案内します。</p>
+      <div class="form-intro"><span>HOW TO PLAY</span><p><b>メールで無料見積もり</b>　「必須」の項目を入力してください。仕様が未定ならLINEでも相談できます。</p></div>
 
       <fieldset><legend><b>STAGE 1</b> 作りたいもの</legend>
         <div class="field-grid two">
@@ -92,5 +99,18 @@
 </main>
 
 <footer><a class="logo" href="../"><span class="logo-pixel">H</span><span>HADAOJI PRINT<br><b>QUEST</b></span></a><p>オリジナルウェアづくりを、もっと楽しく、分かりやすく。</p><div><a href="../">トップ</a><a href="../about/">運営者情報</a><a href="../privacy/">プライバシーポリシー</a><a href="../contact/">お問い合わせ</a></div><small>© 2026 株式会社ハダオジ</small></footer>
+<script>
+(() => {
+  if (new URLSearchParams(location.search).get('case') !== 'gift2') return;
+  const form = document.getElementById('estimate-form');
+  const presets = { '用途': '個人・プレゼント', 'ウェア': 'Tシャツ（綿）', '枚数': '2', 'ウェアの色': 'ブラック' };
+  const fields = Object.keys(presets).map(name => form.elements.namedItem(name));
+  const positions = [...form.querySelectorAll('[data-print-position]')];
+  if (fields.some(field => !field || field.value) || positions.some(field => field.checked)) return;
+  for (const field of fields) field.value = presets[field.name];
+  for (const field of positions) field.checked = field.value === '左胸' || field.value === '背中';
+  document.getElementById('gift-estimate-note').hidden = false;
+})();
+</script>
 <script src="../estimate.js?v=20260829g" defer></script><script src="/site-menu.js?v=20260909lineclick1" defer></script><script src="../scroll-adventure.js?v=20260830travelfx2" defer></script>
 </body></html>
