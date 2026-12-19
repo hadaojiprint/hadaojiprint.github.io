@@ -103,20 +103,22 @@
 
 </style>
 <style>
-#canva-app-order .cv-order-diagram{list-style:decimal;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding:0;margin:1.2rem 0}
-#canva-app-order .cv-order-diagram li{list-style:none;min-width:0;margin:0;padding:14px 16px;border:2px solid #2d4b36;border-radius:12px;background:#fffaf0;color:#20372a;display:flex;flex-direction:column;align-items:flex-start;gap:7px;overflow-wrap:anywhere}
-#canva-app-order .cv-order-top{display:flex;align-items:center;gap:8px;width:100%;color:#204e3c}
-#canva-app-order .cv-order-top svg{flex:none;width:32px;height:32px;margin-left:auto}
-#canva-app-order .cv-order-num{background:#234a37;color:#fff9e9;border-radius:6px;font-size:1rem;line-height:1;padding:8px;font-weight:800;font-variant-numeric:tabular-nums}
-#canva-app-order .cv-order-tag{font-weight:800;font-size:.85rem}
-#canva-app-order .cv-order-diagram li h3{font-size:1.04rem;line-height:1.45;margin:0;color:#20372a}
-#canva-app-order .cv-order-diagram li p{font-size:.94rem;line-height:1.65;margin:0 0 4px;color:#20372a}
-#canva-app-order .cv-order-chip{margin-top:auto;background:#e1eddc;color:#214936;padding:4px 7px;border-radius:4px;font-size:.79rem;font-weight:700}
-#canva-app-order .cv-order-fallback{border-left:4px solid #805a29;background:#fff3d9;border-radius:5px;padding:14px 16px;color:#352a19}
-#canva-app-order .cv-order-fallback :is(h3,p){margin:.35em 0;color:#352a19}
+#flow .cv-order-diagram{list-style:decimal;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding:0;margin:1.2rem 0}
+#flow .cv-order-diagram li{list-style:none;min-width:0;margin:0;padding:14px 16px;border:2px solid #2d4b36;border-radius:12px;background:#fffaf0;color:#20372a;display:flex;flex-direction:column;align-items:flex-start;gap:7px;overflow-wrap:anywhere}
+#flow .cv-order-top{display:flex;align-items:center;gap:8px;width:100%;color:#204e3c}
+#flow .cv-order-art{width:100%;margin:0 0 4px;border-radius:5px;aspect-ratio:720/350}
+#flow .cv-order-art img{display:block;width:100%;height:100%;object-fit:contain}
+#canva-app-order{scroll-margin-top:110px}
+#flow .cv-order-num{background:#234a37;color:#fff9e9;border-radius:6px;font-size:1rem;line-height:1;padding:8px;font-weight:800;font-variant-numeric:tabular-nums}
+#flow .cv-order-tag{font-weight:800;font-size:.85rem}
+#flow .cv-order-diagram li h3{font-size:1.04rem;line-height:1.45;margin:0;color:#20372a}
+#flow .cv-order-diagram li p{font-size:.94rem;line-height:1.65;margin:0 0 4px;color:#20372a}
+#flow .cv-order-chip{margin-top:auto;background:#e1eddc;color:#214936;padding:4px 7px;border-radius:4px;font-size:.79rem;font-weight:700}
+#flow .cv-order-fallback{border-left:4px solid #805a29;background:#fff3d9;border-radius:5px;padding:14px 16px;color:#352a19}
+#flow .cv-order-fallback :is(h3,p){margin:.35em 0;color:#352a19}
 #canva-app-order :is(.cv-order-diagram,.cv-order-fallback) a{color:#185344;text-decoration:underline}
-@media(max-width:860px){#canva-app-order .cv-order-diagram{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){#canva-app-order .cv-order-diagram{grid-template-columns:minmax(0,1fr);gap:10px}}
+@media(max-width:860px){#flow .cv-order-diagram{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){#flow .cv-order-diagram{grid-template-columns:minmax(0,1fr);gap:10px}}
 </style>
 </head>
 <body class="article-page">
@@ -150,7 +152,7 @@
 <h1>Canvaで<br>
 <em>Tシャツ</em>を作る方法</h1>
 <p><strong>Canvaアプリでデザインを作り、そのままTシャツを注文できます。</strong> 最初に、Tシャツ商品の選び方から支払い・注文確定までを図解します。データを別のプリント店に送る手順は後半です。</p>
-<p><a href="#canva-app-order">Canvaで注文する6ステップへ</a> ／ <a href="#flow">プリント店に頼む手順へ</a></p>
+<p><a href="#canva-app-order">Canvaで注文する6ステップへ</a> ／ <a href="#screens">プリント店に頼む手順へ</a></p>
 </div>
 <div class="article-cast">
 <div class="article-speech">スマホだけで<br>
@@ -166,9 +168,8 @@
 <p>MISSION MENU</p>
 <a href="#answer">1. 先に結論</a>
 <a href="#canva-app-order">Canvaで注文する6ステップ</a>
-<a href="#flow">2. プリント店への入稿手順</a>
+<a href="#screens">2. プリント店への入稿手順</a>
 <a href="#choose-print-route">注文先・加工の選び方</a>
-<a href="#screens">操作画面の見方</a>
 <a href="#create">3. 作成サイズ</a>
 <a href="#layout">4. デザイン配置</a>
 <a href="#export">5. PNGとPDF</a>
@@ -185,7 +186,7 @@
 <summary>知りたいところへ進む（記事の目次）</summary>
 <nav aria-label="目的別の記事目次">
 <a href="#canva-app-order">Canvaアプリで注文する6ステップ</a>
-<a href="#flow">プリント店へ入稿する7ステップ</a>
+<a href="#screens">プリント店へ入稿する方法</a>
 <a href="#choose-print-route">Canvaで直接注文？プリント店で注文？</a>
 <a href="#create">デザインの作成サイズを決める</a>
 <a href="#transparent">背景を透明にしたい</a>
@@ -199,22 +200,6 @@
 <h2>CanvaアプリだけでTシャツを注文できますか？</h2>
 <p>はい。日本向けのCanva公式サイトにはTシャツのプリント注文があり、Canva公式ヘルプにもスマホでの注文手順があります。Tシャツが注文対象として表示されるデザインなら、Canvaアプリでデザインから配送先・支払いの入力、注文確定まで進められます。Canvaで注文する場合、PNGやPDFに書き出す必要はありません。</p>
 </section>
-<section id="canva-app-order" aria-labelledby="canva-order-title">
-<span class="stage-label">ROUTE A / Canvaで直接注文</span>
-<h2 id="canva-order-title">CanvaアプリでTシャツを作って注文する6ステップ</h2>
-<p>初めてなら、<strong>「プリント」のTシャツ商品から始める</strong>のが近道です。Tシャツの着用イメージを作るだけの「モックアップ」と、実物を注文する画面は別です。</p>
-<ol class="cv-order-diagram">
-<li><div class="cv-order-top"><span class="cv-order-num" aria-hidden="true">01</span><span class="cv-order-tag">検索</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="5.5"/><path d="m14 14 6 6"/></svg></div><h3>Tシャツ商品を選ぶ</h3><p>Canvaアプリのホームで「プリント」を開き、商品から「Tシャツ」を選びます。見つからないときは、<a href="https://www.canva.com/ja_jp/t-shirts/">Canva公式のTシャツページ</a>から始めます。</p><span class="cv-order-chip">ホーム → プリント → Tシャツ</span></li>
-<li><div class="cv-order-top"><span class="cv-order-num" aria-hidden="true">02</span><span class="cv-order-tag">編集</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="m5 16-1 4 4-1L20 7l-3-3L5 16ZM14 7l3 3"/></svg></div><h3>テンプレートを編集する</h3><p>テンプレートか白紙を開き、入っている文字をタップして変更。「テキスト」「素材」「アップロード」から文字や自分の画像を足し、印刷したい位置に置きます。</p><span class="cv-order-chip">文字・素材・自分の画像</span></li>
-<li><div class="cv-order-top"><span class="cv-order-num" aria-hidden="true">03</span><span class="cv-order-tag">注文</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 8h16l-2 12H6L4 8Zm4 1V6a4 4 0 0 1 8 0v3"/></svg></div><h3>「プリント」を開く</h3><p>編集画面の上部にある「プリント（Canvaでプリント）」を選びます。上にないときは「共有」の中を確認し、注文商品がTシャツになっているか見ます。</p><span class="cv-order-chip">編集画面 → プリント</span></li>
-<li><div class="cv-order-top"><span class="cv-order-num" aria-hidden="true">04</span><span class="cv-order-tag">仕様</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="m8 3-5 3 2.5 5L8 10v11h8V10l2.5 1L21 6l-5-3c-.8 3-7.2 3-8 0Z"/></svg></div><h3>色・サイズ・枚数を選ぶ</h3><p>表示された選択肢からTシャツの色・サイズ・枚数などを指定。サイズ表と、この時点で表示される金額を確認します。</p><span class="cv-order-chip">色 → サイズ → 枚数</span></li>
-<li><div class="cv-order-top"><span class="cv-order-num" aria-hidden="true">05</span><span class="cv-order-tag">確認</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="2.5"/></svg></div><h3>仕上がりを確認する</h3><p>プレビューで、文字や絵が切れていないか、位置や大きさが意図どおりかを見ます。違っていたら注文前に編集に戻ります。</p><span class="cv-order-chip">位置・大きさ・見切れ</span></li>
-<li><div class="cv-order-top"><span class="cv-order-num" aria-hidden="true">06</span><span class="cv-order-tag">確定</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18m-14 5h4"/></svg></div><h3>配送先・支払いを入力する</h3><p>購入手続きに進み、配送先と支払い方法を入力。合計金額と配送予定を確認して「注文する」を押せば完了です。</p><span class="cv-order-chip">配送先 → 支払い → 確定</span></li>
-</ol>
-<p class="fine-print">図は操作の流れを整理したものです。アプリのバージョンなどによって、ボタンの名前や位置は変わることがあります。</p>
-<div class="cv-order-fallback"><h3>「プリント」ボタンが見つからないとき</h3><p>まず「共有」を確認。それでもTシャツの注文が出なければ、デザインは消さず、<strong>Canva公式のTシャツ商品を開き直して、絵柄を移して</strong>確認します。商品や配送先が対応していなければ、Canvaからは注文できません。</p><p><strong>外部のプリント店に頼む場合：</strong>「共有」→「ダウンロード」から絵柄だけをPNGまたはPDF（印刷）で保存し、希望の位置・横幅・Tシャツの色・枚数を添えて渡します。袖プリントや蓄光・発泡など、Canvaで希望の指定が見つからない場合もこちらのルートです。<a href="#flow">プリント店への入稿手順へ →</a></p></div>
-<p class="fine-print">参考：<a href="https://www.canva.com/ja_jp/t-shirts/">Canva公式のTシャツ商品ページ</a> ／ <a href="https://www.canva.com/ja_jp/help/order-prints/">Canva公式の注文手順</a> ／ <a href="https://www.canva.com/ja_jp/help/print-unavailable/">プリントボタンが表示されない場合</a>（2026年12月19日確認）</p>
-</section>
 <section id="canva-order-routes" aria-label="注文方法の比較">
 <div class="export-cards">
 <article class="export-card">
@@ -227,7 +212,7 @@
 <span class="cv-art" aria-hidden="true"><img src="assets/card-illustrations-v2/shop.webp" alt="" width="720" height="350" loading="lazy" decoding="async"></span>
 <span class="format-label">ROUTE B</span>
 <h3>プリント店へ入稿</h3>
-<p>生地、プリント位置、枚数、加工方法を相談したい人向け。<a href="#flow">プリント店への入稿手順へ →</a></p>
+<p>生地、プリント位置、枚数、加工方法を相談したい人向け。<a href="#screens">プリント店への入稿手順へ →</a></p>
 </article>
 </div>
 <p>失敗を減らすポイントは、<strong>大きめのサイズで作る・プリントする絵柄だけを書き出す・PNGまたはPDFで保存する・希望の位置と横幅を伝える</strong>の4つです。無料版でも文字・図形・写真の配置と保存はできますが、PNGの背景透過など一部機能は利用プランによって異なります。</p>
@@ -235,91 +220,22 @@
 <img src="assets/canva-print-data-check.webp" width="1672" height="941" loading="eager" decoding="async" alt="CanvaでTシャツを作るときのサイズ・背景透過・保存形式・プリント位置を確認するドット絵図解">
 <figcaption>Canvaで作る → 背景と画質を確認 → PNGまたはPDFで保存 → 位置と大きさを伝える、の順で進めます。</figcaption>
 </figure>
-<div class="canva-flow">
-<div>
-<span class="cv-art" aria-hidden="true"><img src="assets/card-illustrations-v2/purpose.webp" alt="" width="720" height="350" loading="lazy" decoding="async"></span><b>01</b>
-<strong>用途を決める</strong>
-<p>自分用、チーム用、販売用を決める。</p>
-</div>
-<div>
-<span class="cv-art" aria-hidden="true"><img src="assets/card-illustrations-v2/search.webp" alt="" width="720" height="350" loading="lazy" decoding="async"></span><b>02</b>
-<strong>Canvaを開く</strong>
-<p>「Tシャツ」でテンプレートを検索。</p>
-</div>
-<div>
-<span class="cv-art" aria-hidden="true"><img src="assets/card-illustrations-v2/size.webp" alt="" width="720" height="350" loading="lazy" decoding="async"></span><b>03</b>
-<strong>サイズ設定</strong>
-<p>印刷したい比率と大きさで作る。</p>
-</div>
-<div>
-<span class="cv-art" aria-hidden="true"><img src="assets/card-illustrations-v2/layout.webp" alt="" width="720" height="350" loading="lazy" decoding="async"></span><b>04</b>
-<strong>デザイン</strong>
-<p>文字・写真・ロゴを配置する。</p>
-</div>
-<div>
-<span class="cv-art" aria-hidden="true"><img src="assets/card-illustrations-v2/contrast.webp" alt="" width="720" height="350" loading="lazy" decoding="async"></span><b>05</b>
-<strong>背景確認</strong>
-<p>Tシャツ色に重ねて見え方を確認。</p>
-</div>
-<div>
-<span class="cv-art" aria-hidden="true"><img src="assets/card-illustrations-v2/save.webp" alt="" width="720" height="350" loading="lazy" decoding="async"></span><b>06</b>
-<strong>保存する</strong>
-<p>PNGまたはPDFでダウンロード。</p>
-</div>
-<div>
-<span class="cv-art" aria-hidden="true"><img src="assets/card-illustrations-v2/send.webp" alt="" width="720" height="350" loading="lazy" decoding="async"></span><b>07</b>
-<strong>入稿する</strong>
-<p>位置・横幅・色・枚数を伝える。</p>
-</div>
-</div>
 </section>
-<section id="flow">
+<section id="flow" aria-labelledby="canva-app-order">
 <span class="stage-label">STAGE 2</span>
-<h2>Canvaでデザインを作ってプリント店へ入稿する7ステップ</h2>
-<div class="canva-steps">
-<article>
-<span class="cv-art" aria-hidden="true"><img src="assets/card-illustrations-v2/purpose.webp" alt="" width="720" height="350" loading="lazy" decoding="async"></span>
-<b>STEP 1</b>
-<h3>作る目的とTシャツの色を決める</h3>
-<p>自分用、プレゼント、チーム、販売用のどれかを決めます。白・黒・カラーなどボディ色も先に決めると、文字や絵柄の色を選びやすくなります。</p>
-</article>
-<article>
-<span class="cv-art" aria-hidden="true"><img src="assets/card-illustrations-v2/search.webp" alt="" width="720" height="350" loading="lazy" decoding="async"></span>
-<b>STEP 2</b>
-<h3>Canvaで「Tシャツ」を検索する</h3>
-<p>Canvaアプリまたはブラウザを開き、検索欄へ「Tシャツ」と入力します。気に入ったテンプレートを選ぶか、「カスタムサイズ」で新規作成します。</p>
-</article>
-<article>
-<span class="cv-art" aria-hidden="true"><img src="assets/card-illustrations-v2/size.webp" alt="" width="720" height="350" loading="lazy" decoding="async"></span>
-<b>STEP 3</b>
-<h3>プリント位置と実寸を決める</h3>
-<p>「左胸に横10cm」「胸中央にA4程度」「背中に横28cm」のように、位置と完成時の大きさを決めます。迷う場合は希望位置だけ決め、プリント店へ相談できます。</p>
-</article>
-<article>
-<span class="cv-art" aria-hidden="true"><img src="assets/card-illustrations-v2/layout.webp" alt="" width="720" height="350" loading="lazy" decoding="async"></span>
-<b>STEP 4</b>
-<h3>文字・写真・ロゴを配置する</h3>
-<p>文字や画像をページ端へ詰めすぎず、細すぎる線と小さすぎる文字を避けます。テンプレート素材は色・文字・配置を変更し、自分の内容に合わせます。</p>
-</article>
-<article>
-<span class="cv-art" aria-hidden="true"><img src="assets/card-illustrations-v2/contrast.webp" alt="" width="720" height="350" loading="lazy" decoding="async"></span>
-<b>STEP 5</b>
-<h3>Tシャツ色に重ねて確認する</h3>
-<p>白いデザインは白Tシャツで見えにくく、黒いデザインは黒Tシャツで沈みます。完成イメージ用のページを複製し、背景を予定しているTシャツ色に変えて確認します。</p>
-</article>
-<article>
-<span class="cv-art" aria-hidden="true"><img src="assets/card-illustrations-v2/save.webp" alt="" width="720" height="350" loading="lazy" decoding="async"></span>
-<b>STEP 6</b>
-<h3>PNGまたはPDFでダウンロードする</h3>
-<p>背景を透明にしたいロゴ・イラストはPNG、文字や図形中心で配置を保ちたい場合はPDF（印刷）が候補です。スクリーンショットではなく、Canvaの「共有」→「ダウンロード」から保存します。</p>
-</article>
-<article>
-<span class="cv-art" aria-hidden="true"><img src="assets/card-illustrations-v2/send.webp" alt="" width="720" height="350" loading="lazy" decoding="async"></span>
-<b>STEP 7</b>
-<h3>位置・横幅・色・枚数を添えて入稿する</h3>
-<p>保存したファイルと一緒に「左胸・横10cm・黒Tシャツ・20枚」のように伝えます。PNGとPDFのどちらがよいか分からない場合は、両方を送れば確認できます。</p>
-</article>
-</div>
+<h2 id="canva-app-order">CanvaアプリでTシャツを作って注文する6ステップ</h2>
+<p>初めてなら、<strong>「プリント」のTシャツ商品から始める</strong>のが近道です。Tシャツの着用イメージを作るだけの「モックアップ」と、実物を注文する画面は別です。</p>
+<ol class="cv-order-diagram">
+<li><span class="cv-art cv-order-art" aria-hidden="true"><img src="assets/card-illustrations-v2/search.webp" alt="" width="720" height="350" loading="lazy" decoding="async"></span><li><div class="cv-order-top"><span class="cv-order-num" aria-hidden="true">01</span><span class="cv-order-tag">検索</span></div><h3>Tシャツ商品を選ぶ</h3><p>Canvaアプリのホームで「プリント」を開き、商品から「Tシャツ」を選びます。見つからないときは、<a href="https://www.canva.com/ja_jp/t-shirts/">Canva公式のTシャツページ</a>から始めます。</p><span class="cv-order-chip">ホーム → プリント → Tシャツ</span></li>
+<li><span class="cv-art cv-order-art" aria-hidden="true"><img src="assets/card-illustrations-v2/layout.webp" alt="" width="720" height="350" loading="lazy" decoding="async"></span><li><div class="cv-order-top"><span class="cv-order-num" aria-hidden="true">02</span><span class="cv-order-tag">編集</span></div><h3>テンプレートを編集する</h3><p>テンプレートか白紙を開き、入っている文字をタップして変更。「テキスト」「素材」「アップロード」から文字や自分の画像を足し、印刷したい位置に置きます。</p><span class="cv-order-chip">文字・素材・自分の画像</span></li>
+<li><span class="cv-art cv-order-art" aria-hidden="true"><img src="assets/card-illustrations-v2/direct.webp" alt="" width="720" height="350" loading="lazy" decoding="async"></span><li><div class="cv-order-top"><span class="cv-order-num" aria-hidden="true">03</span><span class="cv-order-tag">注文</span></div><h3>「プリント」を開く</h3><p>編集画面の上部にある「プリント（Canvaでプリント）」を選びます。上にないときは「共有」の中を確認し、注文商品がTシャツになっているか見ます。</p><span class="cv-order-chip">編集画面 → プリント</span></li>
+<li><span class="cv-art cv-order-art" aria-hidden="true"><img src="assets/card-illustrations-v2/size.webp" alt="" width="720" height="350" loading="lazy" decoding="async"></span><li><div class="cv-order-top"><span class="cv-order-num" aria-hidden="true">04</span><span class="cv-order-tag">仕様</span></div><h3>色・サイズ・枚数を選ぶ</h3><p>表示された選択肢からTシャツの色・サイズ・枚数などを指定。サイズ表と、この時点で表示される金額を確認します。</p><span class="cv-order-chip">色 → サイズ → 枚数</span></li>
+<li><span class="cv-art cv-order-art" aria-hidden="true"><img src="assets/card-illustrations-v2/contrast.webp" alt="" width="720" height="350" loading="lazy" decoding="async"></span><li><div class="cv-order-top"><span class="cv-order-num" aria-hidden="true">05</span><span class="cv-order-tag">確認</span></div><h3>仕上がりを確認する</h3><p>プレビューで、文字や絵が切れていないか、位置や大きさが意図どおりかを見ます。違っていたら注文前に編集に戻ります。</p><span class="cv-order-chip">位置・大きさ・見切れ</span></li>
+<li><span class="cv-art cv-order-art" aria-hidden="true"><img src="assets/card-illustrations-v2/send.webp" alt="" width="720" height="350" loading="lazy" decoding="async"></span><li><div class="cv-order-top"><span class="cv-order-num" aria-hidden="true">06</span><span class="cv-order-tag">確定</span></div><h3>配送先・支払いを入力する</h3><p>購入手続きに進み、配送先と支払い方法を入力。合計金額と配送予定を確認して「注文する」を押せば完了です。</p><span class="cv-order-chip">配送先 → 支払い → 確定</span></li>
+</ol>
+<p class="fine-print">図は操作の流れを整理したものです。アプリのバージョンなどによって、ボタンの名前や位置は変わることがあります。</p>
+<div class="cv-order-fallback"><h3>「プリント」ボタンが見つからないとき</h3><p>まず「共有」を確認。それでもTシャツの注文が出なければ、デザインは消さず、<strong>Canva公式のTシャツ商品を開き直して、絵柄を移して</strong>確認します。商品や配送先が対応していなければ、Canvaからは注文できません。</p><p><strong>外部のプリント店に頼む場合：</strong>「共有」→「ダウンロード」から絵柄だけをPNGまたはPDF（印刷）で保存し、希望の位置・横幅・Tシャツの色・枚数を添えて渡します。袖プリントや蓄光・発泡など、Canvaで希望の指定が見つからない場合もこちらのルートです。<a href="#screens">プリント店への入稿手順へ →</a></p></div>
+<p class="fine-print">参考：<a href="https://www.canva.com/ja_jp/t-shirts/">Canva公式のTシャツ商品ページ</a> ／ <a href="https://www.canva.com/ja_jp/help/order-prints/">Canva公式の注文手順</a> ／ <a href="https://www.canva.com/ja_jp/help/print-unavailable/">プリントボタンが表示されない場合</a>（2026年12月19日確認）</p>
 </section>
 <section id="choose-print-route">
 <span class="stage-label">ROUTE CHECK</span>
